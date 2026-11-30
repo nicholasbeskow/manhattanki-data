@@ -1653,6 +1653,12 @@
           "tags": [
             "ManhattanProject::C2::T3::L04_Tissue_Repair",
             "AnkiHub_Optional::Manhattanki::C2::T3::L04_Tissue_Repair"
+          ],
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ada327fb-0cf0-40fe-a226-b4e100e6ecb7"
+            }
           ]
         },
         {
