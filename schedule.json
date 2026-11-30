@@ -1649,7 +1649,7 @@
           "label": "Tissue Repair",
           "code": "C2T3L04",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48769095",
-          "query": "tag:ManhattanProject::C2::T3::L04_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L04_*",
+          "query": "tag:ManhattanProject::C2::T3::L04_Tissue_Repair OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L04_Tissue_Repair",
           "tags": [
             "ManhattanProject::C2::T3::L04_Tissue_Repair",
             "AnkiHub_Optional::Manhattanki::C2::T3::L04_Tissue_Repair"
@@ -1659,7 +1659,8 @@
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ada327fb-0cf0-40fe-a226-b4e100e6ecb7"
             }
-          ]
+          ],
+          "cards": 77
         },
         {
           "label": "EL: Inflammation & Repair",
