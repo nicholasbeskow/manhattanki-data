@@ -1695,6 +1695,7 @@
         {
           "label": "EL: Heart Valve Dysfunction",
           "code": "C2T3L08",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48785505",
           "query": "tag:ManhattanProject::C2::T3::L08_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L08_*",
           "tags": [
             "ManhattanProject::C2::T3::L08_Heart_Valve_Dysfunction",
@@ -1740,6 +1741,7 @@
         {
           "label": "Blood Microbiology",
           "code": "C2T3L11",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48784693",
           "query": "tag:ManhattanProject::C2::T3::L11_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L11_*",
           "tags": [
             "ManhattanProject::C2::T3::L11_Blood_Microbiology",
