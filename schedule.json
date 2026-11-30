@@ -1666,27 +1666,29 @@
           "label": "EL: Inflammation & Repair",
           "code": "C2T3L05",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48769129",
-          "query": "tag:ManhattanProject::C2::T3::L05_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L05_*",
+          "query": "tag:ManhattanProject::C2::T3::L05_EL_Inflammation_and_Repair OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L05_EL_Inflammation_and_Repair",
           "tags": [
-            "ManhattanProject::C2::T3::L05_Inflammation_and_Repair",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L05_Inflammation_and_Repair"
+            "ManhattanProject::C2::T3::L05_EL_Inflammation_and_Repair",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L05_EL_Inflammation_and_Repair"
           ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0378b64f-c3c3-4aed-856c-b4f1011fc698"
             }
-          ]
+          ],
+          "cards": 4
         },
         {
           "label": "Postlab5: Posterior Mediastinum",
           "code": "C2T3L06",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48729097",
-          "query": "tag:ManhattanProject::C2::T3::L06_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L06_*",
+          "query": "tag:ManhattanProject::C2::T3::L06_Postlab_Posterior_Mediastinum OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L06_Postlab_Posterior_Mediastinum",
           "tags": [
-            "ManhattanProject::C2::T3::L06_Postlab5_Posterior_Mediastinum",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L06_Postlab5_Posterior_Mediastinum"
-          ]
+            "ManhattanProject::C2::T3::L06_Postlab_Posterior_Mediastinum",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L06_Postlab_Posterior_Mediastinum"
+          ],
+          "cards": 58
         },
         {
           "label": "CardioPulm Lab"
