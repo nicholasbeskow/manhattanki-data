@@ -1708,17 +1708,17 @@
           "label": "Pulmonary Circulation",
           "code": "C2T3L07",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48789839",
-          "query": "tag:ManhattanProject::C2::T3::L07_Pulmonary_Circulation OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L07_Pulmonary_Circulation",
-          "tags": [
-            "ManhattanProject::C2::T3::L07_Pulmonary_Circulation",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L07_Pulmonary_Circulation"
-          ],
           "cards": 108,
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=21358414-609a-486e-aa9e-b4e100e705ef"
             }
+          ],
+          "query": "tag:ManhattanProject::C2::T3::L07_Pulmonary_Circulation OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L07_Pulmonary_Circulation",
+          "tags": [
+            "ManhattanProject::C2::T3::L07_Pulmonary_Circulation",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L07_Pulmonary_Circulation"
           ]
         },
         {
@@ -1739,6 +1739,7 @@
         {
           "label": "Pulmonary Gas Diffusion & Blood Transport",
           "code": "C2T3L09",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48829469",
           "query": "tag:ManhattanProject::C2::T3::L09_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L09_*",
           "tags": [
             "ManhattanProject::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport",
@@ -1790,7 +1791,7 @@
         {
           "label": "Microbiology of the Lung",
           "code": "C2T3L13",
-          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48731397",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48812371",
           "query": "tag:ManhattanProject::C2::T3::L13_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L13_*",
           "tags": [
             "ManhattanProject::C2::T3::L13_Microbiology_of_the_Lung",
