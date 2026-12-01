@@ -1708,11 +1708,12 @@
           "label": "Pulmonary Circulation",
           "code": "C2T3L07",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48789839",
-          "query": "tag:ManhattanProject::C2::T3::L07_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L07_*",
+          "query": "tag:ManhattanProject::C2::T3::L07_Pulmonary_Circulation OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L07_Pulmonary_Circulation",
           "tags": [
             "ManhattanProject::C2::T3::L07_Pulmonary_Circulation",
             "AnkiHub_Optional::Manhattanki::C2::T3::L07_Pulmonary_Circulation"
-          ]
+          ],
+          "cards": 108
         },
         {
           "label": "EL: Heart Valve Dysfunction",
