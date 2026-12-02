@@ -1725,11 +1725,12 @@
           "label": "EL: Heart Valve Dysfunction",
           "code": "C2T3L08",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48785505",
-          "query": "tag:ManhattanProject::C2::T3::L08_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L08_*",
+          "query": "tag:ManhattanProject::C2::T3::L08_Heart_Valve_Dysfunction OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L08_Heart_Valve_Dysfunction",
           "tags": [
             "ManhattanProject::C2::T3::L08_Heart_Valve_Dysfunction",
             "AnkiHub_Optional::Manhattanki::C2::T3::L08_Heart_Valve_Dysfunction"
-          ]
+          ],
+          "cards": 64
         }
       ]
     },
