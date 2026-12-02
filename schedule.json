@@ -1757,11 +1757,12 @@
         {
           "label": "VM Lab -- Inflammation & Repair",
           "code": "C2T3L10",
-          "query": "tag:ManhattanProject::C2::T3::L10_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L10_*",
+          "query": "tag:ManhattanProject::C2::T3::L10_VM_Lab_Inflammation_and_Repair OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L10_VM_Lab_Inflammation_and_Repair",
           "tags": [
             "ManhattanProject::C2::T3::L10_VM_Lab_Inflammation_and_Repair",
             "AnkiHub_Optional::Manhattanki::C2::T3::L10_VM_Lab_Inflammation_and_Repair"
-          ]
+          ],
+          "cards": 52
         }
       ]
     },
