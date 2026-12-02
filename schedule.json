@@ -1762,7 +1762,13 @@
             "ManhattanProject::C2::T3::L10_VM_Lab_Inflammation_and_Repair",
             "AnkiHub_Optional::Manhattanki::C2::T3::L10_VM_Lab_Inflammation_and_Repair"
           ],
-          "cards": 52
+          "cards": 52,
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=82f4c2d8-a838-4ac1-ada7-b4f1012015d9"
+            }
+          ]
         }
       ]
     },
