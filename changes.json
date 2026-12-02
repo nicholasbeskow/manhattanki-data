@@ -1635,6 +1635,27 @@
         "tagged": [],
         "untagged": []
       }
+    },
+    {
+      "id": "2026-12-02-c2t3-coverage",
+      "published": "2026-12-02T15:55:27Z",
+      "title": "C2T3L08 coverage add-ons",
+      "summary": "Heart Valve Dysfunction: 1 new card (nitroglycerin lowers afterload, from Doupnik's poll) and 1 AnKing baroreflex card tagged (low BP -> more sympathetic outflow).",
+      "lectures": [
+        "C2T3L08"
+      ],
+      "items": {
+        "new": [
+          1796226811860
+        ],
+        "tagged": [
+          1471378736900
+        ]
+      },
+      "lecture_of": {
+        "1796226811860": "C2T3L08",
+        "1471378736900": "C2T3L08"
+      }
     }
   ]
 }
