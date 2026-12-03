@@ -1776,7 +1776,13 @@
       "date": "2026-12-03",
       "lectures": [
         {
-          "label": "Basic Biostatistics II"
+          "label": "Basic Biostatistics II",
+          "tags": [
+            "ManhattanProject::EBCR::L07_Basic_Biostatistics_II",
+            "AnkiHub_Optional::Manhattanki::EBCR::L07_Basic_Biostatistics_II"
+          ],
+          "query": "tag:ManhattanProject::EBCR::L07_Basic_Biostatistics_II OR tag:AnkiHub_Optional::Manhattanki::EBCR::L07_Basic_Biostatistics_II",
+          "cards": 30
         }
       ]
     },
