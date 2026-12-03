@@ -1730,7 +1730,13 @@
             "ManhattanProject::C2::T3::L08_Heart_Valve_Dysfunction",
             "AnkiHub_Optional::Manhattanki::C2::T3::L08_Heart_Valve_Dysfunction"
           ],
-          "cards": 66
+          "cards": 66,
+          "links": [
+            {
+              "label": "Lecture recording (part 1)",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=aff1d61e-b532-465d-851a-b51401193451"
+            }
+          ]
         }
       ]
     },
