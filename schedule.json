@@ -1793,6 +1793,56 @@
           ],
           "query": "tag:ManhattanProject::EBCR::L07_Basic_Biostatistics_II OR tag:AnkiHub_Optional::Manhattanki::EBCR::L07_Basic_Biostatistics_II",
           "cards": 30
+        },
+        {
+          "label": "Practical: Lab 1 (Thoracic Wall)",
+          "optional_unlock": true,
+          "cards": 216,
+          "query": "tag:ManhattanProject::C2::Practical::Lab1_Thoracic_Wall OR tag:AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab1_Thoracic_Wall",
+          "tags": [
+            "ManhattanProject::C2::Practical::Lab1_Thoracic_Wall",
+            "AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab1_Thoracic_Wall"
+          ]
+        },
+        {
+          "label": "Practical: Lab 2 (Pericardium & Heart)",
+          "optional_unlock": true,
+          "cards": 550,
+          "query": "tag:ManhattanProject::C2::Practical::Lab2_Pericardium_and_Heart OR tag:AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab2_Pericardium_and_Heart",
+          "tags": [
+            "ManhattanProject::C2::Practical::Lab2_Pericardium_and_Heart",
+            "AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab2_Pericardium_and_Heart"
+          ]
+        },
+        {
+          "label": "Practical: Lab 3 (Nasal Cavity & Larynx)",
+          "optional_unlock": true,
+          "cards": 231,
+          "query": "tag:ManhattanProject::C2::Practical::Lab3_Nasal_Cavity_and_Larynx OR tag:AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab3_Nasal_Cavity_and_Larynx",
+          "tags": [
+            "ManhattanProject::C2::Practical::Lab3_Nasal_Cavity_and_Larynx",
+            "AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab3_Nasal_Cavity_and_Larynx"
+          ]
+        },
+        {
+          "label": "Practical: Lab 4 (Superior Mediastinum, Pleura & Lung)",
+          "optional_unlock": true,
+          "cards": 188,
+          "query": "tag:ManhattanProject::C2::Practical::Lab4_Superior_Mediastinum_Pleura_and_Lung OR tag:AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab4_Superior_Mediastinum_Pleura_and_Lung",
+          "tags": [
+            "ManhattanProject::C2::Practical::Lab4_Superior_Mediastinum_Pleura_and_Lung",
+            "AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab4_Superior_Mediastinum_Pleura_and_Lung"
+          ]
+        },
+        {
+          "label": "Practical: Lab 5 (Posterior Mediastinum)",
+          "optional_unlock": true,
+          "cards": 66,
+          "query": "tag:ManhattanProject::C2::Practical::Lab5_Posterior_Mediastinum OR tag:AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab5_Posterior_Mediastinum",
+          "tags": [
+            "ManhattanProject::C2::Practical::Lab5_Posterior_Mediastinum",
+            "AnkiHub_Optional::ManhattankiBL::C2::Practical::Lab5_Posterior_Mediastinum"
+          ]
         }
       ]
     },
