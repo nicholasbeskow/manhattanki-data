@@ -1869,7 +1869,7 @@
           "label": "Bacteremia & Intravascular Bacterial Infections",
           "code": "C2T3L12",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48731393",
-          "query": "tag:ManhattanProject::C2::T3::L12_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L12_*",
+          "query": "tag:ManhattanProject::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections",
           "tags": [
             "ManhattanProject::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections",
             "AnkiHub_Optional::Manhattanki::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections"
@@ -1879,7 +1879,8 @@
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=47a2abcf-db8b-4316-8da3-b4e100e7510f"
             }
-          ]
+          ],
+          "cards": 38
         },
         {
           "label": "Microbiology of the Lung",
