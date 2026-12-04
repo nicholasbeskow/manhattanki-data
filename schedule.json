@@ -1857,6 +1857,12 @@
           "tags": [
             "ManhattanProject::C2::T3::L11_Blood_Microbiology",
             "AnkiHub_Optional::Manhattanki::C2::T3::L11_Blood_Microbiology"
+          ],
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a46b0f4b-857f-43ca-9c32-b4e100e7379b"
+            }
           ]
         },
         {
@@ -1867,6 +1873,12 @@
           "tags": [
             "ManhattanProject::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections",
             "AnkiHub_Optional::Manhattanki::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections"
+          ],
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=47a2abcf-db8b-4316-8da3-b4e100e7510f"
+            }
           ]
         },
         {
@@ -1877,6 +1889,12 @@
           "tags": [
             "ManhattanProject::C2::T3::L13_Microbiology_of_the_Lung",
             "AnkiHub_Optional::Manhattanki::C2::T3::L13_Microbiology_of_the_Lung"
+          ],
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e28fbf68-1c99-4c41-ba8a-b4e100e7682f"
+            }
           ]
         },
         {
@@ -1887,6 +1905,12 @@
           "tags": [
             "ManhattanProject::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract",
             "AnkiHub_Optional::Manhattanki::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract"
+          ],
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d9a09c8c-387b-4d7b-8c20-b4e100e77f6e"
+            }
           ]
         }
       ]
