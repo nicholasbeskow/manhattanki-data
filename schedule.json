@@ -1887,7 +1887,7 @@
           "label": "Microbiology of the Lung",
           "code": "C2T3L13",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48812371",
-          "query": "tag:ManhattanProject::C2::T3::L13_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L13_*",
+          "query": "tag:ManhattanProject::C2::T3::L13_Microbiology_of_the_Lung OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L13_Microbiology_of_the_Lung",
           "tags": [
             "ManhattanProject::C2::T3::L13_Microbiology_of_the_Lung",
             "AnkiHub_Optional::Manhattanki::C2::T3::L13_Microbiology_of_the_Lung"
@@ -1897,7 +1897,8 @@
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e28fbf68-1c99-4c41-ba8a-b4e100e7682f"
             }
-          ]
+          ],
+          "cards": 89
         },
         {
           "label": "Bacterial Infections of Respiratory Tract",
