@@ -1904,7 +1904,7 @@
           "label": "Bacterial Infections of Respiratory Tract",
           "code": "C2T3L14",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48731399",
-          "query": "tag:ManhattanProject::C2::T3::L14_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L14_*",
+          "query": "tag:ManhattanProject::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract",
           "tags": [
             "ManhattanProject::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract",
             "AnkiHub_Optional::Manhattanki::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract"
@@ -1914,7 +1914,8 @@
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d9a09c8c-387b-4d7b-8c20-b4e100e77f6e"
             }
-          ]
+          ],
+          "cards": 71
         }
       ]
     },
