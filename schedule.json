@@ -1920,6 +1920,20 @@
       ]
     },
     {
+      "date": "2026-12-05",
+      "lectures": [
+        {
+          "label": "Imaging: Heart POCUS Checklist (worksheet)",
+          "optional_unlock": true,
+          "cards": 29,
+          "query": "tag:ManhattanProject::C2::Imaging::POCUS_Heart_Checklist",
+          "tags": [
+            "ManhattanProject::C2::Imaging::POCUS_Heart_Checklist"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "lectures": [
         {
