@@ -1725,11 +1725,6 @@
           "label": "EL: Heart Valve Dysfunction",
           "code": "C2T3L08",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48785505",
-          "query": "tag:ManhattanProject::C2::T3::L08_Heart_Valve_Dysfunction OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L08_Heart_Valve_Dysfunction",
-          "tags": [
-            "ManhattanProject::C2::T3::L08_Heart_Valve_Dysfunction",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L08_Heart_Valve_Dysfunction"
-          ],
           "cards": 66,
           "links": [
             {
@@ -1740,6 +1735,11 @@
               "label": "Lecture recording (part 2)",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b6906932-6a05-43b6-9736-b51401193450"
             }
+          ],
+          "query": "tag:ManhattanProject::C2::T3::L08_Heart_Valve_Dysfunction OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L08_Heart_Valve_Dysfunction",
+          "tags": [
+            "ManhattanProject::C2::T3::L08_Heart_Valve_Dysfunction",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L08_Heart_Valve_Dysfunction"
           ]
         }
       ]
@@ -1751,33 +1751,33 @@
           "label": "Pulmonary Gas Diffusion & Blood Transport",
           "code": "C2T3L09",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48829469",
-          "query": "tag:ManhattanProject::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport",
-          "tags": [
-            "ManhattanProject::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport"
-          ],
+          "cards": 80,
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=093075d9-7262-4113-b220-b4e100e71cfa"
             }
           ],
-          "cards": 80
+          "query": "tag:ManhattanProject::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport",
+          "tags": [
+            "ManhattanProject::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L09_Pulmonary_Gas_Diffusion_and_Blood_Transport"
+          ]
         },
         {
           "label": "VM Lab -- Inflammation & Repair",
           "code": "C2T3L10",
-          "query": "tag:ManhattanProject::C2::T3::L10_VM_Lab_Inflammation_and_Repair OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L10_VM_Lab_Inflammation_and_Repair",
-          "tags": [
-            "ManhattanProject::C2::T3::L10_VM_Lab_Inflammation_and_Repair",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L10_VM_Lab_Inflammation_and_Repair"
-          ],
           "cards": 52,
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=82f4c2d8-a838-4ac1-ada7-b4f1012015d9"
             }
+          ],
+          "query": "tag:ManhattanProject::C2::T3::L10_VM_Lab_Inflammation_and_Repair OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L10_VM_Lab_Inflammation_and_Repair",
+          "tags": [
+            "ManhattanProject::C2::T3::L10_VM_Lab_Inflammation_and_Repair",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L10_VM_Lab_Inflammation_and_Repair"
           ]
         }
       ]
@@ -1787,12 +1787,12 @@
       "lectures": [
         {
           "label": "Basic Biostatistics II",
+          "cards": 30,
+          "query": "tag:ManhattanProject::EBCR::L07_Basic_Biostatistics_II OR tag:AnkiHub_Optional::Manhattanki::EBCR::L07_Basic_Biostatistics_II",
           "tags": [
             "ManhattanProject::EBCR::L07_Basic_Biostatistics_II",
             "AnkiHub_Optional::Manhattanki::EBCR::L07_Basic_Biostatistics_II"
-          ],
-          "query": "tag:ManhattanProject::EBCR::L07_Basic_Biostatistics_II OR tag:AnkiHub_Optional::Manhattanki::EBCR::L07_Basic_Biostatistics_II",
-          "cards": 30
+          ]
         },
         {
           "label": "Practical: Lab 1 (Thoracic Wall)",
@@ -1853,69 +1853,69 @@
           "label": "Blood Microbiology",
           "code": "C2T3L11",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48784693",
-          "query": "tag:ManhattanProject::C2::T3::L11_Blood_Microbiology OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L11_Blood_Microbiology",
-          "tags": [
-            "ManhattanProject::C2::T3::L11_Blood_Microbiology",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L11_Blood_Microbiology"
-          ],
+          "cards": 77,
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a46b0f4b-857f-43ca-9c32-b4e100e7379b"
             }
           ],
-          "cards": 77
+          "query": "tag:ManhattanProject::C2::T3::L11_Blood_Microbiology OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L11_Blood_Microbiology",
+          "tags": [
+            "ManhattanProject::C2::T3::L11_Blood_Microbiology",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L11_Blood_Microbiology"
+          ]
         },
         {
           "label": "Bacteremia & Intravascular Bacterial Infections",
           "code": "C2T3L12",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48731393",
-          "query": "tag:ManhattanProject::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections",
-          "tags": [
-            "ManhattanProject::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections"
-          ],
+          "cards": 38,
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=47a2abcf-db8b-4316-8da3-b4e100e7510f"
             }
           ],
-          "cards": 38
+          "query": "tag:ManhattanProject::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections",
+          "tags": [
+            "ManhattanProject::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L12_Bacteremia_and_Intravascular_Bacterial_Infections"
+          ]
         },
         {
           "label": "Microbiology of the Lung",
           "code": "C2T3L13",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48812371",
-          "query": "tag:ManhattanProject::C2::T3::L13_Microbiology_of_the_Lung OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L13_Microbiology_of_the_Lung",
-          "tags": [
-            "ManhattanProject::C2::T3::L13_Microbiology_of_the_Lung",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L13_Microbiology_of_the_Lung"
-          ],
+          "cards": 89,
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e28fbf68-1c99-4c41-ba8a-b4e100e7682f"
             }
           ],
-          "cards": 89
+          "query": "tag:ManhattanProject::C2::T3::L13_Microbiology_of_the_Lung OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L13_Microbiology_of_the_Lung",
+          "tags": [
+            "ManhattanProject::C2::T3::L13_Microbiology_of_the_Lung",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L13_Microbiology_of_the_Lung"
+          ]
         },
         {
           "label": "Bacterial Infections of Respiratory Tract",
           "code": "C2T3L14",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48731399",
-          "query": "tag:ManhattanProject::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract",
-          "tags": [
-            "ManhattanProject::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract"
-          ],
+          "cards": 71,
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d9a09c8c-387b-4d7b-8c20-b4e100e77f6e"
             }
           ],
-          "cards": 71
+          "query": "tag:ManhattanProject::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract",
+          "tags": [
+            "ManhattanProject::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L14_Bacterial_Infections_of_Respiratory_Tract"
+          ]
         }
       ]
     },
@@ -1934,6 +1934,7 @@
         {
           "label": "Molecular & Cellular Aspects of Asthma",
           "code": "C2T3L16",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48921097",
           "query": "tag:ManhattanProject::C2::T3::L16_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L16_*",
           "tags": [
             "ManhattanProject::C2::T3::L16_Molecular_and_Cellular_Aspects_of_Asthma",
