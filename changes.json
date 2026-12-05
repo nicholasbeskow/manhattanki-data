@@ -1656,6 +1656,35 @@
         "1796226811860": "C2T3L08",
         "1471378736900": "C2T3L08"
       }
+    },
+    {
+      "id": "2026-12-05-c2t3-l11-slide-fix",
+      "published": "2026-12-05T05:08:44Z",
+      "title": "C2T3L11 slide images corrected",
+      "summary": "Blood Microbiology: 7 sepsis cards now show the right Bahner slide on the back (DIC, LPS, LOS, TLR/Dectin, DAMPs). Card fronts unchanged.",
+      "lectures": [
+        "C2T3L11"
+      ],
+      "items": {
+        "edited": [
+          1796438603364,
+          1796438603366,
+          1796438603368,
+          1796438603369,
+          1796438603370,
+          1796438603371,
+          1796438603372
+        ]
+      },
+      "lecture_of": {
+        "1796438603364": "C2T3L11",
+        "1796438603366": "C2T3L11",
+        "1796438603368": "C2T3L11",
+        "1796438603369": "C2T3L11",
+        "1796438603370": "C2T3L11",
+        "1796438603371": "C2T3L11",
+        "1796438603372": "C2T3L11"
+      }
     }
   ]
 }
