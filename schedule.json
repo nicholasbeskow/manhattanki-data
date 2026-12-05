@@ -1853,7 +1853,7 @@
           "label": "Blood Microbiology",
           "code": "C2T3L11",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48784693",
-          "query": "tag:ManhattanProject::C2::T3::L11_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L11_*",
+          "query": "tag:ManhattanProject::C2::T3::L11_Blood_Microbiology OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L11_Blood_Microbiology",
           "tags": [
             "ManhattanProject::C2::T3::L11_Blood_Microbiology",
             "AnkiHub_Optional::Manhattanki::C2::T3::L11_Blood_Microbiology"
@@ -1863,7 +1863,8 @@
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a46b0f4b-857f-43ca-9c32-b4e100e7379b"
             }
-          ]
+          ],
+          "cards": 77
         },
         {
           "label": "Bacteremia & Intravascular Bacterial Infections",
