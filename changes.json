@@ -1685,6 +1685,42 @@
         "1796438603371": "C2T3L11",
         "1796438603372": "C2T3L11"
       }
+    },
+    {
+      "id": "2026-12-06-c2t3-sgt-coverage",
+      "published": "2026-12-06T15:10:00Z",
+      "title": "C2T3: SGT question gaps filled",
+      "summary": "Sophie's and the peer SGT decks checked (124 questions): 1 new card (labile cells, L04), new clozes on 4 existing cards (wound contraction L04, spongiosa shock absorber L08, Henry's law + O2-toxicity spirometry L09), 2 AnKing catalase cards added to L13.",
+      "lectures": [
+        "C2T3L04",
+        "C2T3L08",
+        "C2T3L09",
+        "C2T3L13"
+      ],
+      "items": {
+        "new": [
+          1796568131875
+        ],
+        "edited": [
+          1796054919715,
+          1796185453426,
+          1796227126548,
+          1796227127001
+        ],
+        "tagged": [
+          1500748152278,
+          1500748086048
+        ]
+      },
+      "lecture_of": {
+        "1796568131875": "C2T3L04",
+        "1796054919715": "C2T3L04",
+        "1796185453426": "C2T3L08",
+        "1796227126548": "C2T3L09",
+        "1796227127001": "C2T3L09",
+        "1500748152278": "C2T3L13",
+        "1500748086048": "C2T3L13"
+      }
     }
   ]
 }
