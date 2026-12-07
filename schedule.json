@@ -1940,11 +1940,12 @@
           "label": "Ventilation-Perfusion Matching",
           "code": "C2T3L15",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48939223",
-          "query": "tag:ManhattanProject::C2::T3::L15_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L15_*",
+          "query": "tag:ManhattanProject::C2::T3::L15_Ventilation-Perfusion_Matching OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L15_Ventilation-Perfusion_Matching",
           "tags": [
-            "ManhattanProject::C2::T3::L15_Ventilation_Perfusion_Matching",
-            "AnkiHub_Optional::Manhattanki::C2::T3::L15_Ventilation_Perfusion_Matching"
-          ]
+            "ManhattanProject::C2::T3::L15_Ventilation-Perfusion_Matching",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L15_Ventilation-Perfusion_Matching"
+          ],
+          "cards": 32
         },
         {
           "label": "Molecular & Cellular Aspects of Asthma",
