@@ -1945,7 +1945,13 @@
             "ManhattanProject::C2::T3::L15_Ventilation-Perfusion_Matching",
             "AnkiHub_Optional::Manhattanki::C2::T3::L15_Ventilation-Perfusion_Matching"
           ],
-          "cards": 32
+          "cards": 32,
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=49825782-17c5-4b07-ac0e-b4e100e7a575"
+            }
+          ]
         },
         {
           "label": "Molecular & Cellular Aspects of Asthma",
