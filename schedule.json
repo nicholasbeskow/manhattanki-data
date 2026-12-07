@@ -1962,7 +1962,17 @@
             "ManhattanProject::C2::T3::L16_Molecular_and_Cellular_Aspects_of_Asthma",
             "AnkiHub_Optional::Manhattanki::C2::T3::L16_Molecular_and_Cellular_Aspects_of_Asthma"
           ],
-          "cards": 62
+          "cards": 62,
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=582e82f5-9932-4848-a9e1-b4e100e7c1a2"
+            },
+            {
+              "label": "Lecture recording (start)",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=49825782-17c5-4b07-ac0e-b4e100e7a575&start=6167"
+            }
+          ]
         }
       ]
     },
