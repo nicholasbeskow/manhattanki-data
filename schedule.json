@@ -1939,6 +1939,7 @@
         {
           "label": "Ventilation-Perfusion Matching",
           "code": "C2T3L15",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48939223",
           "query": "tag:ManhattanProject::C2::T3::L15_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L15_*",
           "tags": [
             "ManhattanProject::C2::T3::L15_Ventilation_Perfusion_Matching",
@@ -1948,7 +1949,7 @@
         {
           "label": "Molecular & Cellular Aspects of Asthma",
           "code": "C2T3L16",
-          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48921097",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48937617",
           "query": "tag:ManhattanProject::C2::T3::L16_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L16_*",
           "tags": [
             "ManhattanProject::C2::T3::L16_Molecular_and_Cellular_Aspects_of_Asthma",
@@ -1972,6 +1973,7 @@
         {
           "label": "Disturbances of Blood Flow",
           "code": "C2T3L18",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48938815",
           "query": "tag:ManhattanProject::C2::T3::L18_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L18_*",
           "tags": [
             "ManhattanProject::C2::T3::L18_Disturbances_of_Blood_Flow",
