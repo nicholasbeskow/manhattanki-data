@@ -1957,11 +1957,12 @@
           "label": "Molecular & Cellular Aspects of Asthma",
           "code": "C2T3L16",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48937617",
-          "query": "tag:ManhattanProject::C2::T3::L16_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L16_*",
+          "query": "tag:ManhattanProject::C2::T3::L16_Molecular_and_Cellular_Aspects_of_Asthma OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L16_Molecular_and_Cellular_Aspects_of_Asthma",
           "tags": [
             "ManhattanProject::C2::T3::L16_Molecular_and_Cellular_Aspects_of_Asthma",
             "AnkiHub_Optional::Manhattanki::C2::T3::L16_Molecular_and_Cellular_Aspects_of_Asthma"
-          ]
+          ],
+          "cards": 62
         }
       ]
     },
