@@ -1721,6 +1721,26 @@
         "1500748152278": "C2T3L13",
         "1500748086048": "C2T3L13"
       }
+    },
+    {
+      "id": "2026-12-09-c2t3-l10-sequence",
+      "published": "2026-12-09T19:39:57Z",
+      "title": "C2T3L10: one new card (order of inflammatory changes)",
+      "summary": "Added a single cloze for the sequence Chen walked through at 3:30 (vascular -> cellular -> necrosis -> reorganization), which the lab worksheet's keyed study question 1 tests.",
+      "lectures": [
+        "C2T3L10"
+      ],
+      "items": {
+        "new": [
+          1796845190420
+        ],
+        "edited": [],
+        "tagged": [],
+        "untagged": []
+      },
+      "lecture_of": {
+        "1796845190420": "C2T3L10"
+      }
     }
   ]
 }
