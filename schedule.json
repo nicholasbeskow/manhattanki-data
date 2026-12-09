@@ -526,10 +526,10 @@
           "instructor": "Riveros",
           "slides": "https://usflearn.instructure.com/courses/2138158/modules/items/48097627",
           "cards": 134,
-          "query": "tag:ManhattanProject::C1::T3::L21_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L21_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L21_Joints_of_Lower_Limb OR tag:ManhattanProject::C1::T3::L21_Joints_of_Lower_Limb",
           "tags": [
-            "ManhattanProject::C1::T3::L21_Joints_of_Lower_Limb",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L21_Joints_of_Lower_Limb"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L21_Joints_of_Lower_Limb",
+            "ManhattanProject::C1::T3::L21_Joints_of_Lower_Limb"
           ]
         }
       ]
@@ -542,10 +542,10 @@
           "code": "C1T3L22",
           "instructor": "Remaley & Wiranowska & Prakash",
           "cards": 59,
-          "query": "tag:ManhattanProject::C1::T3::L22_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L22_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L22_Ligaments_and_Tear OR tag:ManhattanProject::C1::T3::L22_Ligaments_and_Tear",
           "tags": [
-            "ManhattanProject::C1::T3::L22_Ligaments_and_Tear",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L22_Ligaments_and_Tear"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L22_Ligaments_and_Tear",
+            "ManhattanProject::C1::T3::L22_Ligaments_and_Tear"
           ]
         },
         {
@@ -554,10 +554,10 @@
           "instructor": "Bharadwaj",
           "slides": "https://usflearn.instructure.com/courses/2138158/modules/items/47966487",
           "cards": 70,
-          "query": "tag:ManhattanProject::C1::T3::L23_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L23_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L23_Anterior_Thigh_and_Leg OR tag:ManhattanProject::C1::T3::L23_Anterior_Thigh_and_Leg",
           "tags": [
-            "ManhattanProject::C1::T3::L23_Postlab_EL_Anterior_Thigh_and_Leg",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L23_Postlab_EL_Anterior_Thigh_and_Leg"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L23_Anterior_Thigh_and_Leg",
+            "ManhattanProject::C1::T3::L23_Anterior_Thigh_and_Leg"
           ]
         },
         {
@@ -566,10 +566,10 @@
           "instructor": "Bharadwaj",
           "slides": "https://usflearn.instructure.com/courses/2138158/modules/items/48004575",
           "cards": 78,
-          "query": "tag:ManhattanProject::C1::T3::L24_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L24_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L24_Diseases_of_Musculoskeletal_System OR tag:ManhattanProject::C1::T3::L24_Diseases_of_Musculoskeletal_System",
           "tags": [
-            "ManhattanProject::C1::T3::L24_Diseases_of_the_Musculoskeletal_System",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L24_Diseases_of_the_Musculoskeletal_System"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L24_Diseases_of_Musculoskeletal_System",
+            "ManhattanProject::C1::T3::L24_Diseases_of_Musculoskeletal_System"
           ]
         },
         {
@@ -588,10 +588,10 @@
           "instructor": "Remaley & Prakash",
           "slides": "https://usflearn.instructure.com/courses/2138158/modules/items/46078417",
           "cards": 38,
-          "query": "tag:ManhattanProject::C1::T3::L25_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L25_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L25_Trauma OR tag:ManhattanProject::C1::T3::L25_Trauma",
           "tags": [
-            "ManhattanProject::C1::T3::L25_Trauma",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L25_Trauma"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L25_Trauma",
+            "ManhattanProject::C1::T3::L25_Trauma"
           ]
         },
         {
@@ -600,10 +600,10 @@
           "instructor": "Alsaleh",
           "slides": "https://usflearn.instructure.com/courses/2138158/modules/items/48084593",
           "cards": 48,
-          "query": "tag:ManhattanProject::C1::T3::L26_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L26_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L26_Osteoarthritis OR tag:ManhattanProject::C1::T3::L26_Osteoarthritis",
           "tags": [
-            "ManhattanProject::C1::T3::L26_Osteoarthritis",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L26_Osteoarthritis"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L26_Osteoarthritis",
+            "ManhattanProject::C1::T3::L26_Osteoarthritis"
           ]
         },
         {
@@ -626,10 +626,10 @@
           "instructor": "Bharadwaj",
           "slides": "https://usflearn.instructure.com/courses/2138158/modules/items/47967003",
           "cards": 62,
-          "query": "tag:ManhattanProject::C1::T3::L27_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L27_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L27_Posterior_Leg_and_Foot OR tag:ManhattanProject::C1::T3::L27_Posterior_Leg_and_Foot",
           "tags": [
-            "ManhattanProject::C1::T3::L27_Postlab_EL_Posterior_Leg_and_Foot",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L27_Postlab_EL_Posterior_Leg_and_Foot"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L27_Posterior_Leg_and_Foot",
+            "ManhattanProject::C1::T3::L27_Posterior_Leg_and_Foot"
           ]
         },
         {
@@ -638,10 +638,10 @@
           "instructor": "Kothari",
           "slides": "https://usflearn.instructure.com/courses/2138158/modules/items/48075531",
           "cards": 60,
-          "query": "tag:ManhattanProject::C1::T3::L28_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L28_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L28_Nerve_Injury_of_Lower_Limb OR tag:ManhattanProject::C1::T3::L28_Nerve_Injury_of_Lower_Limb",
           "tags": [
-            "ManhattanProject::C1::T3::L28_Nerve_Injury_of_Lower_Limb",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L28_Nerve_Injury_of_Lower_Limb"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L28_Nerve_Injury_of_Lower_Limb",
+            "ManhattanProject::C1::T3::L28_Nerve_Injury_of_Lower_Limb"
           ]
         },
         {
@@ -650,10 +650,10 @@
           "instructor": "Seyfang & Chen",
           "slides": "https://usflearn.instructure.com/courses/2138158/modules/items/48075333",
           "cards": 41,
-          "query": "tag:ManhattanProject::C1::T3::L29_* OR tag:AnkiHub_Optional::Manhattanki::C1::T3::L29_*",
+          "query": "tag:AnkiHub_Optional::Manhattanki::C1::T3::L29_Muscular_Dystrophy OR tag:ManhattanProject::C1::T3::L29_Muscular_Dystrophy",
           "tags": [
-            "ManhattanProject::C1::T3::L29_Muscular_Dystrophy",
-            "AnkiHub_Optional::Manhattanki::C1::T3::L29_Muscular_Dystrophy"
+            "AnkiHub_Optional::Manhattanki::C1::T3::L29_Muscular_Dystrophy",
+            "ManhattanProject::C1::T3::L29_Muscular_Dystrophy"
           ]
         },
         {
