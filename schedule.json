@@ -1999,11 +1999,18 @@
           "label": "Disturbances of Blood Flow",
           "code": "C2T3L18",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48938815",
-          "query": "tag:ManhattanProject::C2::T3::L18_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L18_*",
+          "query": "tag:ManhattanProject::C2::T3::L18_Disturbances_of_Blood_Flow OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L18_Disturbances_of_Blood_Flow",
           "tags": [
             "ManhattanProject::C2::T3::L18_Disturbances_of_Blood_Flow",
             "AnkiHub_Optional::Manhattanki::C2::T3::L18_Disturbances_of_Blood_Flow"
-          ]
+          ],
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2c43fe78-a373-4b93-b9f5-b4e100e8052c"
+            }
+          ],
+          "cards": 160
         }
       ]
     },
