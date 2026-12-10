@@ -2036,11 +2036,12 @@
         {
           "label": "EL: Disturbances of Blood Flow",
           "code": "C2T3L20",
-          "query": "tag:ManhattanProject::C2::T3::L20_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L20_*",
+          "query": "tag:ManhattanProject::C2::T3::L20_Disturbances_of_Blood_Flow OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L20_Disturbances_of_Blood_Flow",
           "tags": [
             "ManhattanProject::C2::T3::L20_Disturbances_of_Blood_Flow",
             "AnkiHub_Optional::Manhattanki::C2::T3::L20_Disturbances_of_Blood_Flow"
-          ]
+          ],
+          "cards": 37
         },
         {
           "label": "VM Lab -- Disturbances of Blood Flow",
