@@ -1758,6 +1758,38 @@
       "lecture_of": {
         "1796934951856": "C2T3L19"
       }
+    },
+    {
+      "id": "2026-12-10-C2T3-L21-coverage",
+      "published": "2026-12-10",
+      "title": "C2T3 L21 VM Lab: 8 AnKing cards added",
+      "summary": "Coverage check against the lab worksheet and ASC questions: added AnKing cards for troponin and CK-MB timing, plaque rupture with thrombosis, and how t-PA, aspirin and heparin work.",
+      "lectures": [
+        "C2T3L21"
+      ],
+      "items": {
+        "new": [
+          1471899075220,
+          1471899082910,
+          1471899095578,
+          1471899134297,
+          1471898867686,
+          1474060036899,
+          1473986398130,
+          1488767918819
+        ],
+        "edited": []
+      },
+      "lecture_of": {
+        "1471899075220": "C2T3L21",
+        "1471899082910": "C2T3L21",
+        "1471899095578": "C2T3L21",
+        "1471899134297": "C2T3L21",
+        "1471898867686": "C2T3L21",
+        "1474060036899": "C2T3L21",
+        "1473986398130": "C2T3L21",
+        "1488767918819": "C2T3L21"
+      }
     }
   ]
 }
