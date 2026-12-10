@@ -2025,7 +2025,13 @@
             "ManhattanProject::C2::T3::L19_Clinical_Correlations",
             "AnkiHub_Optional::Manhattanki::C2::T3::L19_Clinical_Correlations"
           ],
-          "cards": 49
+          "cards": 49,
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c15726c7-51f6-4a16-a70a-b51c00e17e1a"
+            }
+          ]
         },
         {
           "label": "EL: Disturbances of Blood Flow",

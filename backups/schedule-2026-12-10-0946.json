@@ -2020,11 +2020,12 @@
         {
           "label": "EL: Clinical Correlations",
           "code": "C2T3L19",
-          "query": "tag:ManhattanProject::C2::T3::L19_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L19_*",
+          "query": "tag:ManhattanProject::C2::T3::L19_Clinical_Correlations OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L19_Clinical_Correlations",
           "tags": [
             "ManhattanProject::C2::T3::L19_Clinical_Correlations",
             "AnkiHub_Optional::Manhattanki::C2::T3::L19_Clinical_Correlations"
-          ]
+          ],
+          "cards": 49
         },
         {
           "label": "EL: Disturbances of Blood Flow",
