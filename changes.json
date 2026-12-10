@@ -1741,6 +1741,23 @@
       "lecture_of": {
         "1796845190420": "C2T3L10"
       }
+    },
+    {
+      "id": "2026-12-10-C2T3-L19-coverage",
+      "published": "2026-12-10T20:45:00Z",
+      "title": "C2T3L19: one card from the lecturer's MRI question",
+      "summary": "Added a card on reading a low ejection fraction from cine MRI (a dilated LV that barely shrinks), from the lecturer's slide 7 question.",
+      "lectures": [
+        "C2T3L19"
+      ],
+      "items": {
+        "new": [
+          1796934951856
+        ]
+      },
+      "lecture_of": {
+        "1796934951856": "C2T3L19"
+      }
     }
   ]
 }
