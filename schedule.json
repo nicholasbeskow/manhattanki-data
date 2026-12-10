@@ -2057,7 +2057,13 @@
             "ManhattanProject::C2::T3::L21_VM_Lab_Disturbances_of_Blood_Flow",
             "AnkiHub_Optional::Manhattanki::C2::T3::L21_VM_Lab_Disturbances_of_Blood_Flow"
           ],
-          "cards": 39
+          "cards": 39,
+          "links": [
+            {
+              "label": "Lecture recording",
+              "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=155e26d8-7bb6-4f47-9012-b4f10120d64a"
+            }
+          ]
         }
       ]
     },
