@@ -1697,7 +1697,15 @@
           ]
         },
         {
-          "label": "CardioPulm Lab"
+          "label": "CardioPulm Lab",
+          "code": "C2T3L23",
+          "tags": [
+            "ManhattanProject::C2::T3::L23_Cardiopulmonary_Interdisciplinary_Lab",
+            "AnkiHub_Optional::Manhattanki::C2::T3::L23_Cardiopulmonary_Interdisciplinary_Lab"
+          ],
+          "query": "tag:ManhattanProject::C2::T3::L23_Cardiopulmonary_Interdisciplinary_Lab OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L23_Cardiopulmonary_Interdisciplinary_Lab",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48769093",
+          "cards": 65
         }
       ]
     },
