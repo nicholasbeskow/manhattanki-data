@@ -1790,6 +1790,40 @@
         "1473986398130": "C2T3L21",
         "1488767918819": "C2T3L21"
       }
+    },
+    {
+      "id": "2026-12-11-c2t3-l02-lgt-coverage",
+      "published": "2026-12-11T22:36:45Z",
+      "title": "Posterior Mediastinum prelab: 9 new cards from Large Group Tutoring",
+      "summary": "The large-group anatomy quiz tested 9 facts Crofton taught in the L02 prelab that had no card yet: mediastinal boundary, where the esophagus starts and how it crosses the aorta, superior phrenic and bronchial arteries, esophageal lymph and pain pathways, and the hemiazygos.",
+      "lectures": [
+        "C2T3L02"
+      ],
+      "items": {
+        "new": [
+          1797028496487,
+          1797028496488,
+          1797028496489,
+          1797028496490,
+          1797028496491,
+          1797028496492,
+          1797028496493,
+          1797028496494,
+          1797028496495
+        ],
+        "edited": []
+      },
+      "lecture_of": {
+        "1797028496487": "C2T3L02",
+        "1797028496488": "C2T3L02",
+        "1797028496489": "C2T3L02",
+        "1797028496490": "C2T3L02",
+        "1797028496491": "C2T3L02",
+        "1797028496492": "C2T3L02",
+        "1797028496493": "C2T3L02",
+        "1797028496494": "C2T3L02",
+        "1797028496495": "C2T3L02"
+      }
     }
   ]
 }
