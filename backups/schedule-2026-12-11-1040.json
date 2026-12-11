@@ -2081,11 +2081,12 @@
         {
           "label": "EL: ARDS",
           "code": "C2T3L22",
-          "query": "tag:ManhattanProject::C2::T3::L22_* OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L22_*",
+          "query": "tag:ManhattanProject::C2::T3::L22_ARDS OR tag:AnkiHub_Optional::Manhattanki::C2::T3::L22_ARDS",
           "tags": [
             "ManhattanProject::C2::T3::L22_ARDS",
             "AnkiHub_Optional::Manhattanki::C2::T3::L22_ARDS"
-          ]
+          ],
+          "cards": 32
         }
       ]
     }
