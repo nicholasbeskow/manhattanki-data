@@ -1824,6 +1824,33 @@
         "1797028496494": "C2T3L02",
         "1797028496495": "C2T3L02"
       }
+    },
+    {
+      "id": "2026-12-12-c2t3-sgt-coverage",
+      "published": "2026-12-12T16:55:00Z",
+      "title": "SGT coverage: TLR-3, diphtheria antitoxin, asthma PFTs",
+      "summary": "New SGT questions checked against C2T3 cards: 1 new L11 card (TLR-3 recognizes viral dsRNA), plus AnKing cards added to L14 (diphtheria antitoxin) and L16 (asthma FEV1/FVC with bronchodilator response).",
+      "lectures": [
+        "C2T3L11",
+        "C2T3L14",
+        "C2T3L16"
+      ],
+      "items": {
+        "new": [
+          1797093360952
+        ],
+        "edited": [],
+        "tagged": [
+          1537382841616,
+          1537631653103
+        ],
+        "untagged": []
+      },
+      "lecture_of": {
+        "1797093360952": "C2T3L11",
+        "1537382841616": "C2T3L14",
+        "1537631653103": "C2T3L16"
+      }
     }
   ]
 }
